@@ -1,0 +1,39 @@
+# Unity standard gitignore
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Visual Studio / VS Code / JetBrains
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.opendb
+*.VC.db
+
+# OS / temporary files
+.DS_Store
+Thumbs.db
+*.log
+
+# Local, disposable conversion utilities
+/.tools/
+
+# Personal CWA Open Data API credential (copy the tracked example file locally).
+/Assets/StreamingAssets/weather-config.json
+/Assets/StreamingAssets/weather-config.json.meta
